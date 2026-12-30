@@ -1,0 +1,39 @@
+{
+  "network": "base-sepolia",
+  "chainId": 84532,
+  "contract": "JamEscrow",
+  "source": "deploy/base-sepolia/JamEscrow.flat.sol",
+  "compiler": {
+    "solc": "0.8.24",
+    "evmVersion": "cancun",
+    "optimizer": {
+      "enabled": true,
+      "runs": 200
+    }
+  },
+  "deployer_becomes_owner": "0x3c882561e2EB798A18642958B673717666e1c895",
+  "constructorArgsOrdered": [
+    {
+      "name": "_usdc",
+      "value": "0x036CbD53842c5426634e7929541eC2318f3dCF7e"
+    },
+    {
+      "name": "_feeRecipient",
+      "value": "0x3c882561e2EB798A18642958B673717666e1c895"
+    },
+    {
+      "name": "_arbiter",
+      "value": "0x3c882561e2EB798A18642958B673717666e1c895"
+    },
+    {
+      "name": "_authorizationSigner",
+      "value": "0x104A64CE84EdBC8941b26239266f70Cb3b42ca75"
+    }
+  ],
+  "status": "DEPLOYED",
+  "deployed": {
+    "address": "0x09e525148d4785775c542866d88f216d31672a05",
+    "deploymentTx": "0x144d762021a4b0c169dbc350f8a3cf7d60d02f312b4855cdaed160e22522cce8",
+    "note": "Canonical address. Duplicate deployment 0x54d7389660bf73e0aad2286a765ae6ea0937eb40 is ignored."
+  }
+}

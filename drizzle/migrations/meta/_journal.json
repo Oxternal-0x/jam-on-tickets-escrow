@@ -1,0 +1,62 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1790806134686,
+      "tag": "0000_seatgeek_provider",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1790812693499,
+      "tag": "0001_scope_profiles_reviews_read",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1790812714103,
+      "tag": "0002_owner_bound_image_reads",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1790814446778,
+      "tag": "0003_disable_simulated_payments",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1790896094182,
+      "tag": "0004_listings_verification_default_pending",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1790896320230,
+      "tag": "0005_listings_digital_transfer_only",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1790896554827,
+      "tag": "0006_fulfillment_jobs_foundation",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1790896725065,
+      "tag": "0007_fulfillment_jobs_hide_recipient_from_seller",
+      "breakpoints": true
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+DROP FUNCTION IF EXISTS public._rc1_run_as(uuid, text, text, text, text, text);
