@@ -28,10 +28,23 @@ function createSupabaseFetch(supabaseKey: string): typeof fetch {
   };
 }
 
+export function resolveSupabaseClientEnv(
+  metaEnv: Record<string, string | undefined> = import.meta.env,
+  serverEnv: Record<string, string | undefined> | undefined = typeof process !== "undefined"
+    ? process.env
+    : undefined,
+) {
+  const url = metaEnv.VITE_SUPABASE_URL || serverEnv?.SUPABASE_URL || serverEnv?.VITE_SUPABASE_URL;
+  const publishableKey =
+    metaEnv.VITE_SUPABASE_PUBLISHABLE_KEY ||
+    serverEnv?.SUPABASE_PUBLISHABLE_KEY ||
+    serverEnv?.VITE_SUPABASE_PUBLISHABLE_KEY;
+  return { url, publishableKey };
+}
+
 function createSupabaseClient() {
-  const SUPABASE_URL = import.meta.env.VITE_SUPABASE_URL || process.env.SUPABASE_URL;
-  const SUPABASE_PUBLISHABLE_KEY =
-    import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY || process.env.SUPABASE_PUBLISHABLE_KEY;
+  const { url: SUPABASE_URL, publishableKey: SUPABASE_PUBLISHABLE_KEY } =
+    resolveSupabaseClientEnv();
 
   if (!SUPABASE_URL || !SUPABASE_PUBLISHABLE_KEY) {
     const missing = [
